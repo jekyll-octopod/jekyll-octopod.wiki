@@ -1,4 +1,19 @@
-This page will be filled up very soon (ich hope).  
-Until than the [documentation of Jekyll](https://github.com/mojombo/jekyll/wiki/Usage) (from which the octopod command inherits most of its functionality) might help you or just try: `octopod --help`
+The octopod-jekyll command line commands are:
+
+  octopod b[uild]                                  # builds from current path . to ./_site
+  octopod build <path/to/target>                   # compiles and builds the site from the current path . to path/to/target
+  octopod build <path/to/source> <path/to/target>  # compiles from source_path to  path/to/target
+  octopod import <importer name> <options>         # imports posts using named import script
+  octopod setup                                    # Setup blog to become podcast-aware, copy assets and default config
+  octopod episode                                  # adds a post for a new episode
+  octopod deploy                                   # deploys your site via rsync
+  octopod <command> --help                         # for more information on a specific command.
+  octopod s[erver]                                               # Starts the server
+
+Configuration is read from '<source>/_config.yml' but can be overridden. 
+Available options are documented in `_config.yml`.
+In case, you deleted some of the options, a full reference can be found in `_config.yml.sample`.
+
+All derived Jekyll command line tasks can be found in Jekylls [Usage Documentation](https://github.com/mojombo/jekyll/wiki/Usage), from which the octopod command inherits most of its functionality) 
 
 _Continue reading with [[Liquid filters]]._
