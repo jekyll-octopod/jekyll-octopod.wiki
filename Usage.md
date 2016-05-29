@@ -35,9 +35,9 @@ will generate you a template called **YYYY-MM-DD-why-i-_3-octopod.md** (YYYY-MM-
       m4a: name.m4a
       mp3: name.mp3
       ogg: name.ogg
-   chapters: 
-     - '00:00:00.000 Intro.'
-     - '00:00:30.000 Outro.'
+    chapters: 
+    - '00:00:00.000 Intro.'
+    - '00:00:30.000 Outro.'
     ---
     ## {{ page.subtitle }}
 
