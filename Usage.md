@@ -47,10 +47,10 @@ will generate you a template called **YYYY-MM-DD-why-i-_3-octopod.md** (YYYY-MM-
 
     * Note
 
-The part between the "---" and the "---" is the YAML front matter](https://github.com/informatom/jekyll-octopod/wiki/The-post-template). This is where all the metadata is stored. Below the YAML frontmatter is the area (body) where you can write down your posts content (like the show notes and stuff). This strange looking `{{ page | web_player_moderator:site }}` thingy is the [Liquid filter](https://github.com/informatom/jekyll-octopod/wiki/Liquid-filters) which represents the iframe, where the web player will be included later.
+The part between the "---" and the "---" is the YAML front matter](https://github.com/mojombo/jekyll/wiki/YAML-Front-Matter). This is where all the metadata is stored. Below the YAML frontmatter is the area (body) where you can write down your posts content (like the show notes and stuff). This strange looking `{{ page | web_player_moderator:site }}` thingy is the [Liquid filter](https://github.com/informatom/jekyll-octopod/wiki/Liquid-filters) which represents the iframe, where the web player will be included later.
 
 When all this work is done you are ready to take a first look.  
-The following command generates your site and start a local webserver for a preview. You kann check your new pocasting website by opening [http://localhost:4000](http://localhost:4000).
+The following command generates your site and start a local webserver for a preview. You can check your new podcasting website by opening [http://localhost:4000](http://localhost:4000).
 
     octopod --url "http://localhost:4000" --server
 
