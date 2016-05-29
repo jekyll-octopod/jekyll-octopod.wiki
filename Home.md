@@ -6,7 +6,7 @@ As the documentation has been growing lately, we split it up in several pages:
 4. [[Usage]]
 5. [[The command line tool]]
 6. [[Liquid filters]]
-7. [[The post template]]
+7. [[The post structure]]
 8. [[Contributions]]
 9. [[Credits]]
 10. [[License]]
