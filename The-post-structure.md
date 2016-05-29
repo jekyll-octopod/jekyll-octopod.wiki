@@ -34,6 +34,21 @@ posts-dir: "/path/to/post/dir" # default: '_posts'
 ## The body
 
 The body part can contain arbitrary markdown content.
+
+At minimum a short text, the web player (embedded in an iframe) and some links are recommended:
+
+```
+Getting started is hard.
+
+{{ page | web_player_moderator:site }}
+
+## Show Notes und Links
+
+  * Link lists are easily created: [Aua-uff-Code! Podcast](https://aua-uff-co.de)
+```
+
 Audio and script tags get filtered out of the body for feed creation, so that they do not disturb in podcatchers rendering the shown notes. 
+
+
 
 _Continue reading with [[Contributions]]._
