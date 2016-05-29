@@ -1,8 +1,10 @@
+The post template can be found in `/includes/post.html`. It renders the posts from the `/_post` directory.
+
 ## The YAML front matter
 
 jekyll-octopod's YAML front matter is an extension of [Jekyll's YAML front matter](https://github.com/mojombo/jekyll/wiki/YAML-Front-Matter).  
 
-The attributes, that can be set here are best described by an example:
+The attributes, that can be set here are best described by an example, they are quite self-explanatory:
 
 ```
 title: Episode 0
@@ -25,10 +27,12 @@ chapters:
 tags:
   - "a tag"
   - "another tag"
+posts-dir: "/path/to/post/dir" # default: '_posts'
 ```
 
 ## The body
 
-
+The body part can contain arbitrary markdown content.
+Audio and script tags get filtered out of the body for feed creation, so that they do not disturb in podcatchers rendering the shown notes. 
 
 _Continue reading with [[Contributions]]._
