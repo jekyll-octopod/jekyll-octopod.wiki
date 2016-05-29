@@ -4,6 +4,7 @@ jekyll-octopod's YAML front matter is an extension of [Jekyll's YAML front matte
 
 The attributes, that can be set here are best described by an example:
 
+```
 title: Episode 0
 subtitle: Getting Started Is Never Easy
 summary: Otherwise the summary is the first paragraph of the show notes
@@ -18,12 +19,13 @@ audio:
   ogg: episode0.ogg
   m4a: episode0.m4a
 chapters:
-- '00:00:00.000 Intro.'
-- '00:00:30.000 ... Shoubidoubidoo ...'
-- '00:02:45.000 Outro.'
+  - '00:00:00.000 Intro.'
+  - '00:00:30.000 ... Shoubidoubidoo ...'
+  - '00:02:45.000 Outro.'
 tags:
-- "a tag"
-- "another tag"
+  - "a tag"
+  - "another tag"
+```
 
 ## The body
 
