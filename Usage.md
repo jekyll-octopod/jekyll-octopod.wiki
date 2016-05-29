@@ -25,7 +25,7 @@ The following command
 will generate you a template called **YYYY-MM-DD-why-i-_3-octopod.md** (YYYY-MM-DD represents the current date) in your `_posts` subdirectory. When you open it in your text editor you'll see something like that:
 
     ---
-    title: A Title
+    title: Why I <3 Octopod
     subtitle: A Subtle Subtitle
     date: May 22nd, 2016
     layout: post
