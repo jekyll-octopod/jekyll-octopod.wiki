@@ -45,10 +45,10 @@ Getting started is hard.
 ## Show Notes und Links
 
   * Link lists are easily created: [Aua-uff-Code! Podcast](https://aua-uff-co.de)
+  * another link to [Jekyll](https://jekyllrb.com/)
 ```
 
 Audio and script tags get filtered out of the body for feed creation, so that they do not disturb in podcatchers rendering the shown notes. 
-
 
 
 _Continue reading with [[Contributions]]._
