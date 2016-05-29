@@ -3,3 +3,5 @@ While I haven't documentet this part properly it be worth it to take a look at [
 You will get a list of the possible Octopod specific metadata when you type `octopod episode --help` on your command line.
 
 ## The body
+
+_Continue reading with [[Contributing]]._
