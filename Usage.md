@@ -1,5 +1,3 @@
-## Usage
-
 Next, update the configuration settings in the configation file `_config.yaml` in the application directory. (You are already in it.)
 
 * You might want to change the images and logos in the `img` directory
