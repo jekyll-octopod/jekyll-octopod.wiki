@@ -4,4 +4,4 @@ You will get a list of the possible Octopod specific metadata when you type `oct
 
 ## The body
 
-_Continue reading with [[Contributing]]._
+_Continue reading with [[Contributions]]._
