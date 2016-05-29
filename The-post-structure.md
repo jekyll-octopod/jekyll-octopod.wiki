@@ -1,4 +1,5 @@
 The post template can be found in `/includes/post.html`. It renders the posts from the `/_post` directory.
+Each post has to have a certain structure, it contains of the YAML front matter and the body part.
 
 ## The YAML front matter
 
