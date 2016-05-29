@@ -14,7 +14,7 @@ octopod import <importer name> <options>
 # imports posts using named import script
 
 octopod setup                                    
-# Setup blog to become podcast-aware, copy assets and default config
+# Sets up Jekyll site to become podcast-aware, copies assets and default config. Asks for confirmation on file overwrite.
 
 octopod episode                                  
 # adds a post for a new episode
