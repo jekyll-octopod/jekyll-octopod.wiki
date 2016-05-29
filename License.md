@@ -10,3 +10,6 @@ The following assets from seperate projects are packaged in this repo:
 * iCheck, version 1.0.1, http://git.io/arlzeA, MIT License
 * JQuery, version 1.11.3., https://jquery.com/, MIT License
 * Demo Audio from Bensound, http://www.bensound.com/royalty-free-music, CC BY-ND 3.0 License
+
+Congrats, you have read all, there is to read!
+_Back to [[Home]]._
