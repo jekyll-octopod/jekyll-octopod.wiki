@@ -91,7 +91,7 @@ Gets a number of seconds and returns an human readable duration string of it.
     {{ 1252251 | string_of_duration }} => "00:03:13"
 
 ### String of size
-Gets a number of bytes and returns an human readable string of it.
+Gets a number of bytes and returns a human readable string of it.
 
     {{ 1252251 | string_of_size }} => "1.19M"
 
