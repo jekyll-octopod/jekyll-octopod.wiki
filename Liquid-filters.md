@@ -101,7 +101,7 @@ Returns the host a given url
     {{ 'https://github.com/pattex/octopod' | host_from_url }} => "github.com"
 
 ### Disqus configuration
-Generates the config for disqus integration If a page object is given, it generates the config variables only for this page. Otherwise it generate only the global config variables.
+Generates the config for disqus integration. If a page object is given, it generates the config variables only for this page. Otherwise it generate only the global config variables.
 
     {{ site | disqus_config }}
     {{ site | disqus_config:page }}
