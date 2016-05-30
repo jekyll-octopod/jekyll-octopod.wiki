@@ -86,7 +86,7 @@ Returns the script tag initialzing the web player for the episode of a given pag
     {{ page | web_player_script_tag:site }}
 
 ### String of duration
-Gets a number of seconds and returns an human readable duration string of it.
+Gets a number of seconds and returns a human readable duration string of it.
 
     {{ 1252251 | string_of_duration }} => "00:03:13"
 
