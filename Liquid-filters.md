@@ -16,7 +16,17 @@ Escapes HTML entities in JSON strings.
 Replaces relative urls with full urls
 
     {{ "about.html" | expand_urls }}             => "/about.html"
-    {{ "about.html" | expand_urls:site.url }}  => "http://example.com/about.html"
+    {{ "about.html" | expand_urls:site.url }}    => "http://example.com/about.html"
+
+### Remove Script and Audio tags
+Removes unwanted tags from shownotes
+
+    {{ page.content | remove_script_and_audio }}
+
+### Http Only
+changes url from requesting https to http
+    
+    {{ url | http_only }} => "http://..."
 
 ### Time to RSS schema
 Formats a Time to be RSS compatible.
@@ -60,10 +70,20 @@ Returns an `<audio>` tag for a given page with `<source>` tags in it for every a
 
     {{ page | audio_tag:site }}
 
+### Web player moderator
+Returns the web player iframe for the episode of a given page.
+
+    {{ page | web_player_moderator:site }}
+
 ### Web player
-Returns the web player for the episode of a given page.
+Returns the web player for the episode of a given page, to be used in the file created for the iframe mentioned above.
 
     {{ page | web_player:site }}
+
+### Web player script tag
+Returns the script tag initialzing the web player for the episode of a given page, to be used in the file created for the iframe mentioned above.
+
+    {{ page | web_player_script_tag:site }}
 
 ### String of duration
 Gets a number of seconds and returns an human readable duration string of it.
