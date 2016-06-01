@@ -13,8 +13,8 @@ source 'http://rubygems.org'
 gem 'jekyll-octopod'
 ```
 
-This way, we tell Jekyll, that we want to use Jekyll-Octopod.
-Now we install the Jekyll-Octopod and it's dependencies and run the setup script via:
+This way, we tell Jekyll that we want to use Jekyll-Octopod.
+Now we install the Jekyll-Octopod and its dependencies and run the setup script via:
 
 ```
 $ bundle install
