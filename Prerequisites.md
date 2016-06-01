@@ -1,4 +1,4 @@
-The [Ruby programming language](http://www.ruby-lang.org/) and it's package manager [Bundler](http://gembundler.com/).
+The [Ruby programming language](http://www.ruby-lang.org/) and its package manager [Bundler](http://gembundler.com/).
 
 Nice installation guides for the different operating systems can be found at
 the [Rails Girls Website](http://guides.railsgirls.com/install). You can stop
