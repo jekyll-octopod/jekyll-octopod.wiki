@@ -1,11 +1,11 @@
 The post template can be found in `/includes/post.html`. It renders the posts from the `/_post` directory.
-Each post has to have a certain structure, it contains of the YAML front matter and the body part.
+Each post has to have a certain structure which consists of the YAML front matter and of the body part.
 
 ## The YAML front matter
 
 jekyll-octopod's YAML front matter is an extension of [Jekyll's YAML front matter](https://github.com/mojombo/jekyll/wiki/YAML-Front-Matter).  
 
-The attributes, that can be set here are best described by an example, they are quite self-explanatory:
+The attributes that can be set here are best described with the following example; they are quite self-explanatory:
 
 ```
 title: Episode 0
@@ -35,7 +35,7 @@ posts-dir: "/path/to/post/dir" # default: '_posts'
 
 The body part can contain arbitrary markdown content.
 
-At minimum a short text, the web player (embedded in an iframe) and some links are recommended:
+At minimum a short text, the web player (embedded in an iframe) and some links are recommended. For example:
 
 ```
 Getting started is hard.
